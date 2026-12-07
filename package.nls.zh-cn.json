@@ -1,0 +1,8 @@
+{
+    "extension.description": "点击窗口关闭按钮，直接收起到 Windows 任务栏，保留 VS Code 运行。",
+    "command.enable": "启用关闭到任务栏",
+    "command.disable": "停用关闭到任务栏",
+    "command.exit": "真正退出 VS Code",
+    "setting.enabled": "点击 VS Code 窗口右上角关闭按钮时，直接收起到任务栏。",
+    "setting.logDirectory": "Windows 组件日志的绝对目录。留空时使用扩展存储目录，修改后请重新加载窗口。"
+}

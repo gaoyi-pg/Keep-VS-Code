@@ -1,0 +1,7 @@
+dist/
+native/bin/
+runtime/
+__pycache__/
+*.pyc
+*.log
+.vscode/

@@ -1,0 +1,8 @@
+{
+    "extension.description": "Click the window close button to keep VS Code running on the Windows taskbar.",
+    "command.enable": "Enable close to taskbar",
+    "command.disable": "Disable close to taskbar",
+    "command.exit": "Quit VS Code",
+    "setting.enabled": "Minimize the VS Code window to the taskbar when its close button is clicked.",
+    "setting.logDirectory": "Absolute directory for Windows component logs. Leave empty to use extension storage. Reload the window after changing this setting."
+}

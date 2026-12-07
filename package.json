@@ -1,0 +1,75 @@
+{
+    "name": "close-to-taskbar",
+    "displayName": "Keep VS Code",
+    "description": "%extension.description%",
+    "version": "1.0.0",
+    "publisher": "gaoyi-local",
+    "engines": {
+        "vscode": "^1.100.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "extensionKind": [
+        "ui"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./src/extension.js",
+    "l10n": "./l10n",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/gaoyi-pg/Keep-VS-Code.git"
+    },
+    "homepage": "https://github.com/gaoyi-pg/Keep-VS-Code#readme",
+    "bugs": {
+        "url": "https://github.com/gaoyi-pg/Keep-VS-Code/issues"
+    },
+    "capabilities": {
+        "untrustedWorkspaces": {
+            "supported": true
+        },
+        "virtualWorkspaces": true
+    },
+    "scripts": {
+        "check": "node --check src/extension.js",
+        "test": "node --test tests/extension.test.js"
+    },
+    "contributes": {
+        "commands": [
+            {
+                "command": "closeToTaskbar.enable",
+                "category": "Keep VS Code",
+                "title": "%command.enable%"
+            },
+            {
+                "command": "closeToTaskbar.disable",
+                "category": "Keep VS Code",
+                "title": "%command.disable%"
+            },
+            {
+                "command": "closeToTaskbar.exit",
+                "category": "Keep VS Code",
+                "title": "%command.exit%"
+            }
+        ],
+        "configuration": {
+            "title": "Keep VS Code",
+            "properties": {
+                "closeToTaskbar.enabled": {
+                    "type": "boolean",
+                    "default": true,
+                    "scope": "application",
+                    "description": "%setting.enabled%"
+                },
+                "keepVSCode.logDirectory": {
+                    "type": "string",
+                    "default": "",
+                    "scope": "application",
+                    "description": "%setting.logDirectory%"
+                }
+            }
+        }
+    }
+}
